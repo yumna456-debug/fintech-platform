@@ -1,0 +1,31 @@
+.risk-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.risk-low {
+  background: rgba(39, 174, 96, 0.15);
+  color: var(--low-risk);
+  border: 1px solid var(--low-risk);
+}
+
+.risk-medium {
+  background: rgba(243, 156, 18, 0.15);
+  color: var(--medium-risk);
+  border: 1px solid var(--medium-risk);
+}
+
+.risk-high {
+  background: rgba(231, 76, 60, 0.15);
+  color: var(--high-risk);
+  border: 1px solid var(--high-risk);
+}
+
+.risk-large {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
